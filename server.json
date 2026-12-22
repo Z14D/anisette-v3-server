@@ -2,7 +2,7 @@
   "servers": [
     {
       "name": "Local Anisette RS",
-      "address": "http://192.168.0.138:6969?backend=macos"
+      "address": "http://192.168.0.138:6969?backend=windows"
     }
   ]
 }
